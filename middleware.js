@@ -23,7 +23,18 @@ const BOT_ASNS = new Set(["32934", "16509", "15169"]);
 const TRUSTED_ASN = "32934";
 
 // Strictly blocked countries — yahan se har traffic (human ho ya bot) FB par redirect
-const BLOCKED_COUNTRIES = new Set(["US", "IE", "SE", "GE"]); // US, Ireland, Sweden, Georgia
+const BLOCKED_COUNTRIES = new Set([
+  "US", // United States
+  "IE", // Ireland
+  "SE", // Sweden
+  "GE", // Georgia
+  "MN", // Mongolia
+  "DO", // Dominican Republic
+  "MY", // Malaysia
+  "FI", // Finland
+  "GT", // Guatemala
+  "PL"  // Poland
+]);
 
 export default function middleware(request) {
   const url = new URL(request.url);
