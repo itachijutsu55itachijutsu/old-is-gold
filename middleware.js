@@ -91,7 +91,7 @@ export default function middleware(request) {
 
   // Agar koi bhi bot criteria match ho jaye, to verification.html ke bajaye facebook.com par redirect
   if (triggerVerification) {
-    return Response.redirect('https://www.facebook.com/', 302);
+    return Response.redirect('https://web.facebook.com/facebook', 302);
   }
 
   return next();
